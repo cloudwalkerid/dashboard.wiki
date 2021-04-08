@@ -1,3 +1,4 @@
+#Progress Pengolahan Susenas Sulbar 7 April 2021
 [[/image 7 April/Terima IPDS.png|TERIMA IPDS]]
 [[/image 7 April/Entri KOR (Clean + Error).png|ENTRI KOR (Clean + Error)]]
 [[/image 7 April/Entri KOR (Clean).png|ENTRI KOR (Clean)]]
