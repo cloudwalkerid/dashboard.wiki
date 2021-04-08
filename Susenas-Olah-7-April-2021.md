@@ -1,6 +1,6 @@
 ## Progress Pengolahan Susenas Sulbar 7 April 2021
 + TERIMA IPDS
-> [[/image 7 April/Terima IPDS.png=250x|TERIMA IPDS]]
+> [[/image 7 April/Terima IPDS.png =250x|TERIMA IPDS]]
 + ENTRI KOR (Clean + Error)
 > [[/image 7 April/Entri KOR (Clean + Error).png|ENTRI KOR (Clean + Error)]]
 + ENTRI KOR (Clean)
